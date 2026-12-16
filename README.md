@@ -4,7 +4,7 @@
 
 **A third-person thriller for Windows · Solo entry in the 2026 Epic AI MegaJam**
 
-[Download the Windows demo](https://rhaevon.itch.io/the-final-cut) · [Watch 38 seconds of gameplay](https://youtu.be/BB8XjgkYs2s) · [2026 Epic AI MegaJam entry](https://itch.io/jam/2026-epic-ai-megajam/rate/5371240)
+[Watch 38 seconds of gameplay](https://youtu.be/BB8XjgkYs2s) · [Windows demo on itch.io](https://rhaevon.itch.io/the-final-cut) · [2026 Epic AI MegaJam entry](https://itch.io/jam/2026-epic-ai-megajam/rate/5371240)
 
 [![The illuminated Art Deco cinema at the start of The Final Cut. Watch the gameplay video.](images/cinema.jpg)](https://youtu.be/BB8XjgkYs2s)
 
@@ -29,20 +29,22 @@ At the edit bay, press **E** to trigger **RE-CUT**. The gate behind you closes, 
 ## Design notes
 
 - **Two kinds of danger.** Red lasers cost health. Violet rewind gates cost progress. The gate near the bracelet flashes once a second. Cross while it’s lit and you return to the entrance with your health and clue intact.
-- **One cut, several changes.** A Blueprint event coordinates the route change with the laser’s light and damage. During testing, I waited through another pulse cycle to check that the beam stayed off and the crossing remained safe.
+- **One cut, several changes.** A Blueprint event coordinates the route change with the laser’s light and damage. Testing through the next pulse cycle helped verify that the beam stayed off and the crossing remained safe.
 - **From cinema to maze.** The blackout hides the scene change. As the player wakes up, the picture comes back into focus and the maze soundtrack takes over.
 
-## Play the demo
+## Windows demo
+
+> **Compatibility note.** The original jam launcher (`MyProject.exe`) is unsigned. Windows blocked it during a recent launch check. If your system blocks it, keep your security settings in place and [watch the gameplay video](https://youtu.be/BB8XjgkYs2s).
 
 1. Download [the free Windows build on itch.io](https://rhaevon.itch.io/the-final-cut) (781 MB).
 2. Extract the entire ZIP, keeping the folders together.
 3. Open `MyProject.exe` in the extracted folder.
 
-The jam build was playtested on Windows 11. It contains flashing lights and scenes of suspense.
+I playtested the jam build on Windows 11 in November 2026. It contains flashing lights and scenes of suspense.
 
 ## Production
 
-I entered solo as **Rhaevon** on November 12–15, 2026. I designed the maze, directed the cinematic sequences and playtested the full route.
+I entered the November 12–15, 2026 jam as **Rhaevon**, a solo developer. I designed the maze, directed the cinematic sequences and playtested the full route.
 
 | Area | Tools and contributions |
 | --- | --- |
